@@ -35,7 +35,7 @@
     ".github/DJANGO_MIGRATIONS.md": "812f598c85b7f6766773819b42ba1dda4015388d34ce6f021e37d98f1238ada5",
     ".gitignore": "c18893e27962e9b18f267e60d0b779a606d3c45bb79b3f480482411bcb72246f",
     "Dockerfile": "85cc463641e0a16e7ec4d0b41b1e06b94b6e1b4d5d72f9143e07d59a1aa78412",
-    "LEAME.md": "b0c6d1d63b33c017164200851b12581357b596a7c1711625e7a02a22247bc926",
+    "LEAME.md": "ced8dad28bbdc7a75b8e9a8b666cce9a46248d0ffbd905fdb7d646dfa313d7a8",
     "README.md": "3947a58cfb20f8941b3ae12ec45612216328dfdcfdacb38de8e9c54332bcee5f",
     "conf/INSTALL_SETTINGS.md": "78b2249970083276922f36aa3ca001f361586a44f7d6e63437bf9e42bcbb1b92",
     "conf/apache/00-logs.conf": "3c2ab4e693e528d2cad37c0c5bb0bc4511803a7f206b339182de192d4e398092",
@@ -51,7 +51,7 @@
     "conf/keycloak/realm-test.json": "26b3709507bdafc0cd78937caa36ce9e81025f397a5a0715c7282439a4abd125",
     "conf/template_settings.py": "c5992e0f3c790e278f5b9836bf83e5f5b09065da15cdcec51c1a5fd0672d1899",
     "conf/urls.py": "64f45afef6e992281d08fdee364bea909b30ebb0ff67ed8f7f15d1e05d0bb24a",
-    "container_install.sh": "50ddba2bd92b0d35307ad9ed239c4f685abf72b6295e81a348a6e4b07cec60ca",
+    "container_install.sh": "1736cbdbf2b3bc42821b8a71148dd2e51dadbdb3303b3a72e858fb511fe7ba29",
     "deployment_health/README.md": "3d7c4295938708813369deeac9edc0eb8fe2153c77d03f9138febf3aed715aa5",
     "deployment_health/__init__.py": "bedcff132309f8970b1ca72fcea20c7cb38bb727d48f82d96dbf7104922abda0",
     "deployment_health/urls.py": "07e650212769881297faa2ad3b3f6569f3fd527ef57286f3877f15135efd7ad1",
@@ -63,6 +63,6 @@
     "scripts/smoke_test.sh": "809633366c12e798f3fab9fd69b91a8be70db6bfed6f5a19af7798cf29f3285b"
   },
   "source": "BU-ISCIII deployment standards",
-  "standard_revision": "985652744d68f3c0d57ee9caf311140754a4a481",
+  "standard_revision": "429f6f3519a72a60c109e0a337f0bd296b253c4a",
   "standard_version": "0.1.0"
 }
