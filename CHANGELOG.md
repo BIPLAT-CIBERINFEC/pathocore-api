@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Changed`
 
-- [#XX](https://github.com/BIPLAT-CIBERINFEC/pathocore-api/pull/XX) Sync with BU-ISCIII deployment standards 429f6f3: quiet Compose validation in the installer and updated `LEAME.md`.
+- [#42](https://github.com/BIPLAT-CIBERINFEC/pathocore-api/pull/42) Sync with BU-ISCIII deployment standards 429f6f3: quiet Compose validation in the installer and updated `LEAME.md`.
 - [#39](https://github.com/BIPLAT-CIBERINFEC/pathocore-api/pull/39) Sync with BU-ISCIII deployment standards 9856527: auto-generated Django secret key, configurable Apache config path, versioned container installer, and the shared `install_system_packages` wrapper outside the application block.
 - [#40](https://github.com/BIPLAT-CIBERINFEC/pathocore-api/pull/40) Pin `tj-actions/changed-files` to a commit SHA (v47.0.6) in the lint workflow.
 - [#36](https://github.com/BIPLAT-CIBERINFEC/pathocore-api/pull/36) Align standalone and orchestrated Keycloak OIDC settings, and restore the deployment project descriptor.
